@@ -10,3 +10,4 @@
 * https://stackoverflow.com/questions/20288711/post-install-script-with-python-setuptools
 * https://stackoverflow.com/questions/17806485/execute-a-python-script-post-install-using-distutils-setuptools 
 * https://stackoverflow.com/questions/5932804/set-file-permissions-in-setup-py-file
+* https://packaging.python.org/guides/distributing-packages-using-setuptools/?highlight=pypirc#id78

@@ -1,3 +1,5 @@
+https://github.com/tomchen/example_pypi_package
+
 ## Python Package Distribution Guide Links
 
 * https://amir.rachum.com/blog/2017/07/28/python-entry-points/
